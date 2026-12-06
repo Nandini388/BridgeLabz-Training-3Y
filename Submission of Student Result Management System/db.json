@@ -1,0 +1,9 @@
+{
+  "students": [
+    { "id": 1, "name": "Aarav Shah", "section": "A", "marks": 92, "grade": "A" },
+    { "id": 2, "name": "Diya Patel", "section": "B", "marks": 78, "grade": "C" },
+    { "id": 3, "name": "Kabir Rao", "section": "A", "marks": 85, "grade": "B" },
+    { "id": 4, "name": "Meera Nair", "section": "C", "marks": 66, "grade": "D" },
+    { "id": 5, "name": "Rohan Das", "section": "B", "marks": 73, "grade": "C" }
+  ]
+}

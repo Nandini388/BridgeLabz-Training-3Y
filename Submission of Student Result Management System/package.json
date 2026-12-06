@@ -1,0 +1,18 @@
+{
+  "name": "student-result-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "concurrently": "9.1.2",
+    "json-server": "0.17.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "server": "json-server --watch db.json --port 3001",
+    "dev": "concurrently -k \"npm:server\" \"npm:start\"",
+    "build": "react-scripts build"
+  }
+}
