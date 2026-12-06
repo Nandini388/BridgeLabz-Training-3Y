@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Q10 — Registration Form</title><link rel="stylesheet" href="style.css"></head><body><header><a href="index.html">← All questions</a><h1>Q10 — Registration Form Validation</h1></header><main><section><form id="registration-form" novalidate>
+<label for="registration-name">Name</label><input id="registration-name" name="name" type="text" autocomplete="name" required><p id="name-error" class="error" aria-live="polite"></p>
+<label for="registration-email">Email</label><input id="registration-email" name="email" type="email" autocomplete="email" required><p id="email-error" class="error" aria-live="polite"></p>
+<label for="registration-password">Password (at least 8 characters)</label><input id="registration-password" name="password" type="password" required><p id="password-error" class="error" aria-live="polite"></p>
+<button type="submit">Register</button><p id="registration-success" class="success" role="status" hidden>Registration successful!</p>
+</form><p>For the uniqueness example, <code>student@example.com</code> is already registered.</p></section></main><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="Q10.js"></script></body></html>
