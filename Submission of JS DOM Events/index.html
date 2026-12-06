@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript DOM and Events — Q1–Q9</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="Q1.js"></script>
+  <script defer src="Q2.js"></script>
+  <script defer src="Q3.js"></script>
+  <script defer src="Q4.js"></script>
+  <script defer src="Q5.js"></script>
+  <script defer src="Q6.js"></script>
+  <script defer src="Q7.js"></script>
+  <script defer src="Q8.js"></script>
+  <script defer src="Q9.js"></script>
+</head>
+<body class="theme-light">
+  <header class="page-header">
+    <h1>JavaScript DOM and Events</h1>
+    <p>Interactive solutions for Questions 1–9. Each exercise has its own JavaScript file.</p>
+  </header>
+
+  <main>
+    <section class="card" id="q1">
+      <h2>Q1. Dynamic Product List Manager</h2>
+      <form id="product-form" class="inline-form">
+        <label class="sr-only" for="product-input">New product</label>
+        <input id="product-input" type="text" placeholder="Product name" required>
+        <button type="submit">Add product</button>
+      </form>
+      <ul id="product-list" class="product-list"></ul>
+      <p class="hint">Edit and Delete are handled by one delegated listener on the list. Click outside an edited item to save it.</p>
+    </section>
+
+    <section class="card" id="q2">
+      <h2>Q2. Live Character Counter</h2>
+      <label for="counter-text">Message (maximum 100 characters)</label>
+      <textarea id="counter-text" maxlength="100" rows="4" placeholder="Type up to 100 characters"></textarea>
+      <div class="counter-row">
+        <output id="char-counter" class="counter">100 characters remaining</output>
+        <button id="counter-reset" type="button" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="card" id="q3">
+      <h2>Q3. Three-Step Form</h2>
+      <form id="multi-step-form" novalidate>
+        <div class="form-step" data-step="0">
+          <label for="step-name">Name</label>
+          <input id="step-name" name="name" type="text" autocomplete="name" required>
+          <p class="field-error" id="name-error"></p>
+        </div>
+        <div class="form-step" data-step="1" hidden>
+          <label for="step-email">Email</label>
+          <input id="step-email" name="email" type="email" autocomplete="email" required>
+          <p class="field-error" id="email-error"></p>
+        </div>
+        <div class="form-step" data-step="2" hidden>
+          <label for="step-password">Password (at least 6 characters)</label>
+          <input id="step-password" name="password" type="password" minlength="6" required>
+          <p class="field-error" id="password-error"></p>
+        </div>
+        <div class="button-row">
+          <button id="step-back" type="button" class="secondary" disabled>Back</button>
+          <button id="step-next" type="button">Next</button>
+        </div>
+        <div id="step-summary" class="result" hidden></div>
+      </form>
+    </section>
+
+    <section class="card" id="q4">
+      <h2>Q4. Theme Switcher</h2>
+      <div class="button-row">
+        <button type="button" data-theme-choice="light">Light</button>
+        <button type="button" data-theme-choice="dark">Dark</button>
+        <button type="button" data-theme-choice="blue">Blue</button>
+      </div>
+      <p id="theme-status" class="result">Current theme: Light</p>
+    </section>
+
+    <section class="card" id="q5">
+      <h2>Q5. Image Gallery with Modal</h2>
+      <div id="gallery" class="gallery">
+        <button type="button" class="gallery-item" aria-label="Preview mountain landscape">
+          <img src="https://picsum.photos/seed/gallery-one/400/260" alt="Mountain landscape">
+        </button>
+        <button type="button" class="gallery-item" aria-label="Preview ocean landscape">
+          <img src="https://picsum.photos/seed/gallery-two/400/260" alt="Ocean landscape">
+        </button>
+        <button type="button" class="gallery-item" aria-label="Preview forest landscape">
+          <img src="https://picsum.photos/seed/gallery-three/400/260" alt="Forest landscape">
+        </button>
+        <button type="button" class="gallery-item" aria-label="Preview desert landscape">
+          <img src="https://picsum.photos/seed/gallery-four/400/260" alt="Desert landscape">
+        </button>
+        <button type="button" class="gallery-item" aria-label="Preview flower close-up">
+          <img src="https://picsum.photos/seed/gallery-five/400/260" alt="Flower close-up">
+        </button>
+        <button type="button" class="gallery-item" aria-label="Preview city at dusk">
+          <img src="https://picsum.photos/seed/gallery-six/400/260" alt="City at dusk">
+        </button>
+      </div>
+      <div id="image-modal" class="modal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Image preview">
+          <button id="modal-close" class="modal-close" type="button" aria-label="Close preview">×</button>
+          <img id="modal-image" src="" alt="">
+          <p id="modal-caption"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="q6">
+      <h2>Q6. Real-Time Student Table Filter</h2>
+      <label for="student-search">Search students</label>
+      <input id="student-search" type="search" placeholder="Search name, branch, or CGPA">
+      <table>
+        <thead><tr><th>Name</th><th>Branch</th><th>CGPA</th></tr></thead>
+        <tbody id="student-rows">
+          <tr><td>Aarav Shah</td><td>Computer Science</td><td>8.7</td></tr>
+          <tr><td>Diya Patel</td><td>Electronics</td><td>9.1</td></tr>
+          <tr><td>Kabir Rao</td><td>Mechanical</td><td>7.6</td></tr>
+          <tr><td>Meera Nair</td><td>Computer Science</td><td>9.4</td></tr>
+          <tr><td>Rohan Das</td><td>Civil</td><td>8.1</td></tr>
+        </tbody>
+      </table>
+      <p id="no-students" class="result" hidden>No results found</p>
+    </section>
+
+    <section class="card" id="q7">
+      <h2>Q7. Mouse Path and Coordinates</h2>
+      <p id="mouse-coordinates" class="result" aria-live="polite">Move the mouse inside the box.</p>
+      <div id="mouse-box" class="mouse-box" aria-label="Mouse tracking area"></div>
+      <p class="hint">Double-click inside the box to place a red dot.</p>
+    </section>
+
+    <section class="card" id="q8">
+      <h2>Q8. Custom Dropdown</h2>
+      <div id="custom-dropdown" class="dropdown">
+        <button id="dropdown-toggle" type="button" aria-expanded="false">Choose a fruit</button>
+        <ul id="dropdown-options" class="dropdown-options" hidden>
+          <li><button type="button" data-option="Apple">Apple</button></li>
+          <li><button type="button" data-option="Mango">Mango</button></li>
+          <li><button type="button" data-option="Orange">Orange</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="q9">
+      <h2>Q9. Form Validation and Submit Blocker</h2>
+      <form id="validation-form" novalidate>
+        <label for="full-name">Name</label>
+        <input id="full-name" name="name" type="text" autocomplete="name">
+        <p class="field-error" id="full-name-error"></p>
+
+        <label for="form-email">Email</label>
+        <input id="form-email" name="email" type="email" autocomplete="email">
+        <p class="field-error" id="form-email-error"></p>
+
+        <label for="form-password">Password (at least 6 characters)</label>
+        <input id="form-password" name="password" type="password">
+        <p class="field-error" id="form-password-error"></p>
+
+        <button type="submit">Submit</button>
+        <p id="submit-success" class="result success" role="status" hidden>Form Submitted Successfully</p>
+      </form>
+    </section>
+  </main>
+  <footer><p>Open this page in a browser. No framework or build step is needed.</p></footer>
+</body>
+</html>
