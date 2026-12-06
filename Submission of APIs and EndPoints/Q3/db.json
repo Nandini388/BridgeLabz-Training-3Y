@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Prepare project outline", "priority": "low", "completed": false },
+    { "id": 2, "title": "Review API contract", "priority": "medium", "completed": false },
+    { "id": 3, "title": "Fix login validation", "priority": "high", "completed": true },
+    { "id": 4, "title": "Write user guide", "priority": "low", "completed": true },
+    { "id": 5, "title": "Deploy staging build", "priority": "high", "completed": false },
+    { "id": 6, "title": "Check responsive layout", "priority": "medium", "completed": false }
+  ]
+}

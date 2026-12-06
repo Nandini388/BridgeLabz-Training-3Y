@@ -1,0 +1,9 @@
+{
+  "products": [
+    { "id": 1, "name": "Wireless Headphones", "price": 49.99, "image": "https://picsum.photos/seed/headphones/96/96" },
+    { "id": 2, "name": "Mechanical Keyboard", "price": 79.00, "image": "https://picsum.photos/seed/keyboard/96/96" },
+    { "id": 3, "name": "HD Webcam", "price": 39.50, "image": "https://picsum.photos/seed/webcam/96/96" },
+    { "id": 4, "name": "USB-C Hub", "price": 28.25, "image": "https://picsum.photos/seed/hub/96/96" },
+    { "id": 5, "name": "27-inch Monitor", "price": 189.00, "image": "https://picsum.photos/seed/monitor/96/96" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "employees": [
+    { "id": 1, "name": "Maya Chen", "status": "active" },
+    { "id": 2, "name": "Leo Park", "status": "inactive" },
+    { "id": 3, "name": "Ava Singh", "status": "active" },
+    { "id": 4, "name": "Noah Kim", "status": "inactive" },
+    { "id": 5, "name": "Isla Roy", "status": "active" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "users": [
+    { "id": 1, "name": "Maya Chen", "email": "maya@example.com", "password": "demo-password" },
+    { "id": 2, "name": "Leo Park", "email": "leo@example.com", "password": "demo-password" },
+    { "id": 3, "name": "Ava Singh", "email": "ava@example.com", "password": "demo-password" },
+    { "id": 4, "name": "Noah Kim", "email": "noah@example.com", "password": "demo-password" },
+    { "id": 5, "name": "Isla Roy", "email": "isla@example.com", "password": "demo-password" }
+  ]
+}
